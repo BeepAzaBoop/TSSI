@@ -1,0 +1,146 @@
+[
+{
+  "directory": "/home/azael/projects/TSSI/build/Debug",
+  "command": "/usr/sbin/arm-none-eabi-gcc -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o CMakeFiles/TSSI.dir/Src/main.c.obj -c /home/azael/projects/TSSI/Src/main.c",
+  "file": "/home/azael/projects/TSSI/Src/main.c",
+  "output": "/home/azael/projects/TSSI/build/Debug/CMakeFiles/TSSI.dir/Src/main.c.obj"
+},
+{
+  "directory": "/home/azael/projects/TSSI/build/Debug",
+  "command": "/usr/sbin/arm-none-eabi-gcc -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o CMakeFiles/TSSI.dir/Src/stm32f4xx_it.c.obj -c /home/azael/projects/TSSI/Src/stm32f4xx_it.c",
+  "file": "/home/azael/projects/TSSI/Src/stm32f4xx_it.c",
+  "output": "/home/azael/projects/TSSI/build/Debug/CMakeFiles/TSSI.dir/Src/stm32f4xx_it.c.obj"
+},
+{
+  "directory": "/home/azael/projects/TSSI/build/Debug",
+  "command": "/usr/sbin/arm-none-eabi-gcc -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o CMakeFiles/TSSI.dir/Src/stm32f4xx_hal_msp.c.obj -c /home/azael/projects/TSSI/Src/stm32f4xx_hal_msp.c",
+  "file": "/home/azael/projects/TSSI/Src/stm32f4xx_hal_msp.c",
+  "output": "/home/azael/projects/TSSI/build/Debug/CMakeFiles/TSSI.dir/Src/stm32f4xx_hal_msp.c.obj"
+},
+{
+  "directory": "/home/azael/projects/TSSI/build/Debug",
+  "command": "/usr/sbin/arm-none-eabi-gcc -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o CMakeFiles/TSSI.dir/Src/sysmem.c.obj -c /home/azael/projects/TSSI/Src/sysmem.c",
+  "file": "/home/azael/projects/TSSI/Src/sysmem.c",
+  "output": "/home/azael/projects/TSSI/build/Debug/CMakeFiles/TSSI.dir/Src/sysmem.c.obj"
+},
+{
+  "directory": "/home/azael/projects/TSSI/build/Debug",
+  "command": "/usr/sbin/arm-none-eabi-gcc -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o CMakeFiles/TSSI.dir/Src/syscalls.c.obj -c /home/azael/projects/TSSI/Src/syscalls.c",
+  "file": "/home/azael/projects/TSSI/Src/syscalls.c",
+  "output": "/home/azael/projects/TSSI/build/Debug/CMakeFiles/TSSI.dir/Src/syscalls.c.obj"
+},
+{
+  "directory": "/home/azael/projects/TSSI/build/Debug",
+  "command": "/usr/sbin/arm-none-eabi-gcc -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -x assembler-with-cpp -MMD -MP -g -o CMakeFiles/TSSI.dir/startup_stm32f407xx.s.obj -c /home/azael/projects/TSSI/startup_stm32f407xx.s",
+  "file": "/home/azael/projects/TSSI/startup_stm32f407xx.s",
+  "output": "/home/azael/projects/TSSI/build/Debug/CMakeFiles/TSSI.dir/startup_stm32f407xx.s.obj"
+},
+{
+  "directory": "/home/azael/projects/TSSI/build/Debug",
+  "command": "/usr/sbin/arm-none-eabi-gcc -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o CMakeFiles/TSSI.dir/Src/tssi.c.obj -c /home/azael/projects/TSSI/Src/tssi.c",
+  "file": "/home/azael/projects/TSSI/Src/tssi.c",
+  "output": "/home/azael/projects/TSSI/build/Debug/CMakeFiles/TSSI.dir/Src/tssi.c.obj"
+},
+{
+  "directory": "/home/azael/projects/TSSI/build/Debug",
+  "command": "/usr/sbin/arm-none-eabi-gcc -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o CMakeFiles/TSSI.dir/Src/tssi_can.c.obj -c /home/azael/projects/TSSI/Src/tssi_can.c",
+  "file": "/home/azael/projects/TSSI/Src/tssi_can.c",
+  "output": "/home/azael/projects/TSSI/build/Debug/CMakeFiles/TSSI.dir/Src/tssi_can.c.obj"
+},
+{
+  "directory": "/home/azael/projects/TSSI/build/Debug",
+  "command": "/usr/sbin/arm-none-eabi-gcc -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Src/system_stm32f4xx.c.obj -c /home/azael/projects/TSSI/Src/system_stm32f4xx.c",
+  "file": "/home/azael/projects/TSSI/Src/system_stm32f4xx.c",
+  "output": "/home/azael/projects/TSSI/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Src/system_stm32f4xx.c.obj"
+},
+{
+  "directory": "/home/azael/projects/TSSI/build/Debug",
+  "command": "/usr/sbin/arm-none-eabi-gcc -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj -c /home/azael/projects/TSSI/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c",
+  "file": "/home/azael/projects/TSSI/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c",
+  "output": "/home/azael/projects/TSSI/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj"
+},
+{
+  "directory": "/home/azael/projects/TSSI/build/Debug",
+  "command": "/usr/sbin/arm-none-eabi-gcc -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c.obj -c /home/azael/projects/TSSI/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c",
+  "file": "/home/azael/projects/TSSI/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c",
+  "output": "/home/azael/projects/TSSI/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c.obj"
+},
+{
+  "directory": "/home/azael/projects/TSSI/build/Debug",
+  "command": "/usr/sbin/arm-none-eabi-gcc -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c.obj -c /home/azael/projects/TSSI/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c",
+  "file": "/home/azael/projects/TSSI/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c",
+  "output": "/home/azael/projects/TSSI/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c.obj"
+},
+{
+  "directory": "/home/azael/projects/TSSI/build/Debug",
+  "command": "/usr/sbin/arm-none-eabi-gcc -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c.obj -c /home/azael/projects/TSSI/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c",
+  "file": "/home/azael/projects/TSSI/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c",
+  "output": "/home/azael/projects/TSSI/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c.obj"
+},
+{
+  "directory": "/home/azael/projects/TSSI/build/Debug",
+  "command": "/usr/sbin/arm-none-eabi-gcc -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c.obj -c /home/azael/projects/TSSI/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c",
+  "file": "/home/azael/projects/TSSI/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c",
+  "output": "/home/azael/projects/TSSI/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c.obj"
+},
+{
+  "directory": "/home/azael/projects/TSSI/build/Debug",
+  "command": "/usr/sbin/arm-none-eabi-gcc -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj -c /home/azael/projects/TSSI/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c",
+  "file": "/home/azael/projects/TSSI/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c",
+  "output": "/home/azael/projects/TSSI/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj"
+},
+{
+  "directory": "/home/azael/projects/TSSI/build/Debug",
+  "command": "/usr/sbin/arm-none-eabi-gcc -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c.obj -c /home/azael/projects/TSSI/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c",
+  "file": "/home/azael/projects/TSSI/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c",
+  "output": "/home/azael/projects/TSSI/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c.obj"
+},
+{
+  "directory": "/home/azael/projects/TSSI/build/Debug",
+  "command": "/usr/sbin/arm-none-eabi-gcc -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj -c /home/azael/projects/TSSI/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c",
+  "file": "/home/azael/projects/TSSI/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c",
+  "output": "/home/azael/projects/TSSI/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj"
+},
+{
+  "directory": "/home/azael/projects/TSSI/build/Debug",
+  "command": "/usr/sbin/arm-none-eabi-gcc -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c.obj -c /home/azael/projects/TSSI/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c",
+  "file": "/home/azael/projects/TSSI/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c",
+  "output": "/home/azael/projects/TSSI/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c.obj"
+},
+{
+  "directory": "/home/azael/projects/TSSI/build/Debug",
+  "command": "/usr/sbin/arm-none-eabi-gcc -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c.obj -c /home/azael/projects/TSSI/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c",
+  "file": "/home/azael/projects/TSSI/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c",
+  "output": "/home/azael/projects/TSSI/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c.obj"
+},
+{
+  "directory": "/home/azael/projects/TSSI/build/Debug",
+  "command": "/usr/sbin/arm-none-eabi-gcc -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj -c /home/azael/projects/TSSI/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c",
+  "file": "/home/azael/projects/TSSI/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c",
+  "output": "/home/azael/projects/TSSI/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj"
+},
+{
+  "directory": "/home/azael/projects/TSSI/build/Debug",
+  "command": "/usr/sbin/arm-none-eabi-gcc -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj -c /home/azael/projects/TSSI/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c",
+  "file": "/home/azael/projects/TSSI/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c",
+  "output": "/home/azael/projects/TSSI/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj"
+},
+{
+  "directory": "/home/azael/projects/TSSI/build/Debug",
+  "command": "/usr/sbin/arm-none-eabi-gcc -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c.obj -c /home/azael/projects/TSSI/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c",
+  "file": "/home/azael/projects/TSSI/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c",
+  "output": "/home/azael/projects/TSSI/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c.obj"
+},
+{
+  "directory": "/home/azael/projects/TSSI/build/Debug",
+  "command": "/usr/sbin/arm-none-eabi-gcc -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_can.c.obj -c /home/azael/projects/TSSI/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_can.c",
+  "file": "/home/azael/projects/TSSI/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_can.c",
+  "output": "/home/azael/projects/TSSI/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_can.c.obj"
+},
+{
+  "directory": "/home/azael/projects/TSSI/build/Debug",
+  "command": "/usr/sbin/arm-none-eabi-gcc -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I/home/azael/projects/TSSI/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c.obj -c /home/azael/projects/TSSI/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c",
+  "file": "/home/azael/projects/TSSI/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c",
+  "output": "/home/azael/projects/TSSI/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c.obj"
+}
+]

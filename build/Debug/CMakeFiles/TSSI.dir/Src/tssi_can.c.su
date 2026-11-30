@@ -1,0 +1,4 @@
+/home/azael/projects/TSSI/Src/tssi_can.c:7:19:TSSI_CAN_Init	56	static
+/home/azael/projects/TSSI/Src/tssi_can.c:43:19:TSSI_CAN_Send	48	static
+/home/azael/projects/TSSI/Src/tssi_can.c:57:6:TSSI_CAN_Receive	8	static
+/home/azael/projects/TSSI/Src/tssi_can.c:67:9:TSSI_CAN_GetErrors	16	static

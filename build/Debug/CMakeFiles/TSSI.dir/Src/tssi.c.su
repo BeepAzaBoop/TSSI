@@ -1,0 +1,8 @@
+/home/azael/projects/TSSI/Src/tssi.c:25:16:TSSI_ReadFaults	16	static
+/home/azael/projects/TSSI/Src/tssi.c:37:13:TSSI_UpdateFaults	8	static
+/home/azael/projects/TSSI/Src/tssi.c:38:13:TSSI_Watchdog_Init	8	static
+/home/azael/projects/TSSI/Src/tssi.c:46:13:TSSI_GPIO_Init	40	static
+/home/azael/projects/TSSI/Src/tssi.c:67:6:TSSI_Init	8	static
+/home/azael/projects/TSSI/Src/tssi.c:75:13:TSSI_SendFault	24	static
+/home/azael/projects/TSSI/Src/tssi.c:102:6:TSSI_Poll	24	static
+/home/azael/projects/TSSI/Src/tssi.c:135:6:HAL_GPIO_EXTI_Callback	32	static
